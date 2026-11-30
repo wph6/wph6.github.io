@@ -124,7 +124,7 @@ redirect_from:
       <p class="experience-date">2025.02 &ndash; 2026.02</p>
       <div class="experience-content">
         <h3>National University of Singapore</h3>
-        <p class="experience-role">Research Intern</p>
+        <p class="experience-role">Research Intern <span aria-hidden="true">&middot;</span> HPC-AI Lab</p>
         <p class="experience-advisors">Mentor: <a href="https://www.comp.nus.edu.sg/~youy/" target="_blank" rel="noopener noreferrer">Yang You</a>. Advisors: <a href="https://kaiwang960112.github.io/" target="_blank" rel="noopener noreferrer">Kai Wang</a>, <a href="https://scholar.google.com/citations?user=bGKF2tUAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Yuhao Zhou</a>, <a href="https://henryqin1997.github.io/ziheng_qin/" target="_blank" rel="noopener noreferrer">Ziheng Qin</a>.</p>
       </div>
     </article>
